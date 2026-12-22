@@ -447,7 +447,7 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core] Aguilos, Lacaba",
+    "Racer ": "[Dirt Core] Peñero, Lacaba",
     "Result": "2nd"
   },
 
@@ -458,5 +458,68 @@
     "Category": "",
     "Racer ": "[Dirt Potentials] Rosales, Labrador",
     "Result": "DNF"
+  }
+
+  {
+    "Race ": "Siempre Samboan Adventure Race",
+    "Date": "September 2026",
+    "Race Type": "AR",
+    "Category": "",
+    "Racer ": "[Dirt Core B] Velasco, Rosales, Lacaba",
+    "Result": "2nd"
+  }
+
+  {
+    "Race ": "Siempre Samboan Adventure Race",
+    "Date": "September 2026",
+    "Race Type": "AR",
+    "Category": "",
+    "Racer ": "[Dirt Core A] Peñero, Viojan, Aguilos",
+    "Result": "4th"
+  }
+
+  {
+    "Race ": "Macrohon Trail",
+    "Date": "October 2026",
+    "Race Type": "Trail Race",
+    "Category": "30Km",
+    "Racer ": "Peñero",
+    "Result": "2nd"
+  }
+
+  {
+    "Race ": "Macrohon Trail",
+    "Date": "October 2026",
+    "Race Type": "Trail Race",
+    "Category": "30Km",
+    "Racer ": "Aguilos",
+    "Result": "17th"
+  }
+
+  {
+    "Race ": "Sinirangan Trail Fest",
+    "Date": "November 2026",
+    "Race Type": "Trail Race",
+    "Category": "32Km",
+    "Racer ": "Peñero",
+    "Result": "Champion"
+  }
+
+  {
+    "Race ": "Sinirangan Trail Fest",
+    "Date": "November 2026",
+    "Race Type": "Trail Race",
+    "Category": "15Km",
+    "Racer ": "Barbosa",
+    "Result": "4th"
+  }
+
+  {
+    "Race ": "Sinirangan Trail Fest",
+    "Date": "November 2026",
+    "Race Type": "Trail Race",
+    "Category": "15Km",
+    "Racer ": "Labrador",
+    "Result": "4th"
   }
 ]
