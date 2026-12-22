@@ -69,7 +69,7 @@ Palayan was bustling with crew and supplies. We ate lechon manok, refilled water
 Trekking with Skomad through Tres Marias was cordial — we shared navigation tips and trail warnings. CP7 near Tres Marias Peak 1 was straightforward. CP8 at Ulan Ulan Falls came after about four hours of trekking; it was midnight. We celebrated Lilik’s birthday (he’d hidden fudgee bars as a makeshift cake) and set up for a night abseil beside the waterfall — an amazing, cold, wet experience (I slipped and got doused by the falls). We finished the abseil around 12:45 AM and rolled into Day 2.
 
 <!-- Carousel 1 -->
-<div id="carousel1" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
+<div id="carousel-1" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
     <div class="carousel-inner">
         <div class="carousel-item active">
             <img src="/assets/img/blog/2025-la-routa/1.jpg" class="d-block w-100" alt="Start line photo 1">
@@ -84,11 +84,11 @@ Trekking with Skomad through Tres Marias was cordial — we shared navigation ti
             <img src="/assets/img/blog/2025-la-routa/12.jpg" class="d-block w-100" alt="Start line photo 4">
         </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-1" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Previous</span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#carousel-1" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Next</span>
     </button>
@@ -142,7 +142,7 @@ The Saob abseil was one of the race’s most beautiful moments for us. After a g
 
 The final stage included an MTB leg and a surprise kayak orienteering at CP21 near Biliran Airport — our first kayak-o. It took about an hour to collect the four kayak CPs. After CP21 we fired back onto the bikes and headed to the finish at the Provincial Capitol Grounds in Naval.
 
-<div id="carousel2" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
+<div id="carousel-2" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
     <div class="carousel-inner mb-3">
         <div class="carousel-item active">
             <img src="/assets/img/blog/2025-la-routa/3.jpg" class="d-block w-100" alt="Gear Image 1">
@@ -169,11 +169,11 @@ The final stage included an MTB leg and a surprise kayak orienteering at CP21 ne
             <img src="/assets/img/blog/2025-la-routa/10.jpg" class="d-block w-100" alt="Gear Image 8" loading="lazy">
         </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-2" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Previous</span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#carousel-2" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Next</span>
     </button>

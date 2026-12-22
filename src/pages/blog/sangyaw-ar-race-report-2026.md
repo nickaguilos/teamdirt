@@ -102,7 +102,7 @@ Not exactly what anyone wanted to hear under the late morning sun.
 Still, there was nothing else to do except start walking.
 
 <!-- Carousel 1 -->
-<div id="carousel1" class="carousel slide mb-5 mt-5" data-bs-ride="false">
+<div id="carousel-1" class="carousel slide mb-5 mt-5" data-bs-ride="false">
 <div class="carousel-inner">
 <div class="carousel-item active">
 <div class="d-flex gap-1">
@@ -119,11 +119,11 @@ Still, there was nothing else to do except start walking.
 </div>
 </div>
 
-<button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+<button class="carousel-control-prev" type="button" data-bs-target="#carousel-1" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
 </button>
-<button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+<button class="carousel-control-next" type="button" data-bs-target="#carousel-1" data-bs-slide="next">
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
 </button>

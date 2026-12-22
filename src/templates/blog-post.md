@@ -29,5 +29,5 @@ Continue the story, results, or recap here.
 
 <!--
 For a carousel, copy an existing carousel block from a post in src/pages/blog,
-then give it a unique id (for example, carousel1) and update each image path and alt text.
+then give it a unique id (for example, carousel-1) and update each image path and alt text.
 -->

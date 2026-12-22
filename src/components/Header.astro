@@ -4,14 +4,14 @@ const isHome = Astro.url.pathname === "/";
 ---
 
 <!-- Site Header -->
-<header id="site-head" class:list={["d-flex justify-content-between align-items-center border-bottom", isHome ? "px-3 py-2" : "p-2"]}>
+<header id="site-head" class:list={["d-flex justify-content-between align-items-center", isHome ? "px-3 py-2" : "p-2"]}>
 	<a href="/">
-		<img src={isHome ? "/assets/img/logo-dirt-v2-white.svg" : "/assets/img/logo-dirt-racing-logo-black.png"} id="logo" alt="Team Dirt Logo">
+		<img src={isHome ? "/assets/img/logo-dirt-racing-logo-black.png" : "/assets/img/logo-dirt-racing-logo-black.png"} id="logo" alt="Team Dirt Logo">
 	</a>
 	{isHome ? (
 		<div class="d-flex align-items-center gap-4">
-			<button type="button" class="btn p-0 border-0" disabled aria-label="Store coming soon" title="Store coming soon">
-				<img src="/assets/img/icons/bag.svg" width="24" height="24" alt="" />
+			<button type="button" class="btn p-0 border-0">
+				<img src="/assets/img/icons/bag-black.svg" width="24" height="24" alt="" />
 			</button>
 			<Navigation />
 		</div>

@@ -5,6 +5,7 @@
 
 // Bootstrap SCSS
 @use "bootstrap" with (
+	$font-family-sans-serif: ("Geist", sans-serif),
 	$enable-grid-classes: false,
 	$enable-cssgrid: true,
 	$carousel-control-opacity: 1,

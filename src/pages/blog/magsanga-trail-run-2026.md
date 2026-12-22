@@ -36,7 +36,7 @@ Magsanga marks the beginning of our 2026 campaign. With bigger races ahead, this
 We’re proud of the performance. We’re proud of the effort. And we’re just getting started.
 
 <!-- Carousel 1 -->
-<div id="carousel1" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
+<div id="carousel-1" class="carousel slide mb-5 mt-5" data-bs-ride="carousel">
     <div class="carousel-inner">
         <div class="carousel-item active">
             <img src="/assets/img/blog/2026-magsanga/1.JPG" class="d-block w-100" alt="Start line photo 1">
@@ -75,11 +75,11 @@ We’re proud of the performance. We’re proud of the effort. And we’re just 
             <img src="/assets/img/blog/2026-magsanga/12.JPG" class="d-block w-100" alt="Start line photo 4">
         </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carousel-1" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Previous</span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#carousel-1" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Next</span>
     </button>

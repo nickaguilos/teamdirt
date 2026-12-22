@@ -1,17 +1,15 @@
+@font-face {
+	font-family: "Silka Mono";
+	src: url("/assets/fonts/silkamono-regular-webfont.woff2") format("woff2");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
 
 .mono {
-	font-family: 'JetBrains Mono', monospace;
+	font-family: "Silka Mono", monospace;
 }
 
 figcaption {
-	font-family: 'JetBrains Mono', monospace;
 	font-size: 13px;
 }
-
-.fw-bold {
-	font-weight: 900 !important;
-}
-
-p {
-
-} 

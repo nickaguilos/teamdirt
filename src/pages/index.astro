@@ -5,11 +5,25 @@ import rawResults from "../data/lifetime-results.json";
 const pageTitle = "Team Dirt | Adventure Racing in Eastern Visayas";
 const placeholder = "/assets/img/placeholder.svg";
 const icons = "/assets/img/icons";
-const heroSlides = Array.from({ length: 5 });
+const heroSlides = [
+	// { src: "/assets/img/hero/homepage-hero-1.jpg", alt: "Team Dirt racers holding the Philippine flag after a race" },
+	{ src: "/assets/img/hero/homepage-hero-2.jpg", alt: "Team Dirt cyclists riding a palm-lined road" },
+	// { src: "/assets/img/hero/homepage-hero-3.jpg", alt: "Team Dirt cyclists preparing at a night race finish" },
+	{ src: "/assets/img/hero/homepage-hero-4.jpg", alt: "Team Dirt racers running together on the road" },
+	{ src: "/assets/img/hero/homepage-hero-5.jpg", alt: "Team Dirt racers moving through a forest trail" },
+	// { src: "/assets/img/hero/homepage-hero-6.jpg", alt: "Team Dirt cyclists riding past banana trees" },
+	{ src: "/assets/img/hero/homepage-hero-7.jpg", alt: "Team Dirt at the finish of Taragobay Adventure Race" },
+	{ src: "/assets/img/hero/homepage-hero-8.jpg", alt: "Team Dirt trying to catch up to the lead team in Palompon" },
+	{ src: "/assets/img/hero/homepage-hero-9.jpg", alt: "Team Dirt at the start of Barayong Trail Fest" },
+];
 const racers = [
-	"Erika Viojan", "Gil Peñero", "Nick Aguilos", "Hienrick Velasco",
-	"Jan Nikko Rosales", "Jeff Muchamiel Barbosa", "Daniela Ann Labrador",
-	"Kai Baylen", "Tata Hernaez", "Jim Sabarre", "Frienli Mesias",
+	{ name: "Erika Viojan", image: "/assets/img/avatars/avatar-erika.jpg" },
+	{ name: "Gil Peñero", image: "/assets/img/avatars/avatar-gil.jpg" },
+	{ name: "Nick Aguilos", image: "/assets/img/avatars/avatar-nick.jpg" },
+	{ name: "Hienrick Velasco", image: "/assets/img/avatars/avatar-lilik.jpg" },
+	{ name: "Jan Nikko Rosales", image: "/assets/img/blog/2026-new-racers/janix.jpg" },
+	{ name: "Jeff Muchamiel Barbosa", image: "/assets/img/blog/2026-new-racers/jeff.jpg" },
+	{ name: "Daniela Ann Labrador", image: "/assets/img/blog/2026-new-racers/daniela.jpg" },
 ];
 const recentResults = [...rawResults]
 	.map((result, index) => ({ ...result, index }))
@@ -27,29 +41,30 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	pageDescription="Meet Team Dirt, a multisport endurance and adventure team from Eastern Visayas, Philippines. Explore our races, stories, and ways to support the team."
 	bodyId="home"
 	bodyClass="teamdirt grid m-auto"
+	mainClass="px-2 px-lg-4"
 >
 	<!-- Hero -->
 	<section id="hero" class="home-hero">
 		<div class="home-section-heading py-5">
-			<h1 class="display-5 fw-normal mb-4">Team Dirt</h1>
+			<h1 class="display-5 fw-medium mb-4">Team Dirt</h1>
 			<div class="d-flex align-items-end justify-content-between gap-3">
 				<p class="mb-0">Multisport endurance and adventure team from Eastern Visayas, Philippines</p>
 				<a href="/team-composition" class="btn btn-warning rounded-0 text-nowrap py-2 px-3">Our Story <img src={`${icons}/arrow-right.svg`} alt="" width="15" height="15" /></a>
 			</div>
 		</div>
-		<div id="homeHeroCarousel" class="carousel slide position-relative" aria-label="Team Dirt race photos">
+		<div id="home-hero-carousel" class="carousel slide position-relative" aria-label="Team Dirt race photos">
 			<div class="carousel-inner">
-				{heroSlides.map((_, index) => (
+				{heroSlides.map((slide, index) => (
 					<div class:list={["carousel-item", { active: index === 0 }]}>
-						<img src={placeholder} class="d-block w-100 home-hero-photo" alt="" aria-hidden="true" />
+						<img src={slide.src} class="d-block w-100 object-fit-cover home-hero-photo" alt={slide.alt} loading={index === 0 ? "eager" : "lazy"} fetchpriority={index === 0 ? "high" : undefined} />
 					</div>
 				))}
 			</div>
 			<div class="position-absolute bottom-0 end-0 d-flex gap-1 p-2">
-				<button class="btn btn-light rounded-0 p-1 lh-1" type="button" data-bs-target="#homeHeroCarousel" data-bs-slide="prev" aria-label="Previous photo">
+				<button class="btn btn-light rounded-0 p-1 lh-1" type="button" data-bs-target="#home-hero-carousel" data-bs-slide="prev" aria-label="Previous photo">
 					<img src={`${icons}/arrow-left.svg`} alt="" width="19" height="19" />
 				</button>
-				<button class="btn btn-light rounded-0 p-1 lh-1" type="button" data-bs-target="#homeHeroCarousel" data-bs-slide="next" aria-label="Next photo">
+				<button class="btn btn-light rounded-0 p-1 lh-1" type="button" data-bs-target="#home-hero-carousel" data-bs-slide="next" aria-label="Next photo">
 					<img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" />
 				</button>
 			</div>
@@ -63,18 +78,18 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 			<p class="mb-0">Multisport athletes from Eastern Visayas</p>
 		</div>
 		<div class="position-relative">
-			<div id="teamGallery" class="home-team-gallery d-flex gap-3 overflow-auto" aria-label="Team Dirt racers" tabindex="0">
+			<div id="team-gallery" class="home-team-gallery d-flex gap-3 overflow-auto" aria-label="Team Dirt racers" tabindex="0">
 				{racers.map((racer) => (
-					<a class="d-block flex-shrink-0" href="/team-composition" aria-label={`Meet ${racer}`}>
-						<img src={placeholder} class="w-100 d-block" alt="" loading="lazy" />
+						<a class="d-block flex-shrink-0" href="/team-composition" aria-label={`Meet ${racer.name}`}>
+							<img src={racer.image} class="w-100 d-block object-fit-cover" alt="" loading="lazy" />
 					</a>
 				))}
 			</div>
 			<div class="position-absolute bottom-0 end-0 d-flex gap-1 p-2" aria-label="Team gallery controls">
-				<button id="teamGalleryPrev" class="btn btn-light rounded-0 p-1 lh-1" type="button" aria-label="Previous racer">
+				<button id="team-gallery-prev" class="btn btn-light rounded-0 p-1 lh-1" type="button" aria-label="Previous racer">
 					<img src={`${icons}/arrow-left.svg`} alt="" width="19" height="19" />
 				</button>
-				<button id="teamGalleryNext" class="btn btn-light rounded-0 p-1 lh-1" type="button" aria-label="Next racer">
+				<button id="team-gallery-next" class="btn btn-light rounded-0 p-1 lh-1" type="button" aria-label="Next racer">
 					<img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" />
 				</button>
 			</div>
@@ -89,10 +104,10 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 		<ul class="list-unstyled mb-4">
 			{recentResults.map((result) => (
 				<li class="d-flex align-items-end gap-2 py-3">
-					<span class="home-result-arrow ps-3" aria-hidden="true"><img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></span>
+					<span class="home-result-arrow ps-3 lh-1" aria-hidden="true"><img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></span>
 					<div class="flex-grow-1">
 						<h3 class="fs-6 fw-normal mb-1">{result["Race "].trim()}</h3>
-						<p class="mb-0">{result["Racer "].replace(/^\[[^\]]*\]\s*|^\([^)]*\)\s*/, "")}{result.Category ? `, ${result.Category}` : ""}</p>
+						<p class="mb-0 lh-sm">{result["Racer "].replace(/^\[[^\]]*\]\s*|^\([^)]*\)\s*/, "")}{result.Category ? `, ${result.Category}` : ""}</p>
 					</div>
 					<span class="mono small text-uppercase text-end flex-shrink-0">{result.Result}</span>
 				</li>
@@ -106,18 +121,18 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	<!-- Blog -->
 	<section id="blog" class="home-blog p-0 pt-4 pb-5">
 		<div class="home-section-heading mb-4">
-			<h2 class="fw-normal mb-0">Stories from the<br class="d-lg-none" /> course</h2>
+			<h2 class="fw-normal mb-0">Stories from the course</h2>
 		</div>
-		<div class="grid home-content-grid gap-4">
+		<div class="grid home-content-grid column-gap-4">
 			{stories.map((story) => (
-				<article class="g-col-12 g-col-lg-4 grid home-content-grid gap-4">
-					<a href={story.url} aria-label={story.frontmatter.title} class="g-col-5 g-col-lg-12">
-						<img src={placeholder} alt="" class="w-100 d-block" loading="lazy" />
+				<article class="g-col-12 g-col-lg-4 grid home-content-grid gap-4 px-lg-3">
+					<a href={story.url} aria-label={story.frontmatter.title} class="g-col-5 g-col-lg-12 ratio ratio-1x1">
+						<img src={placeholder} alt="" class="object-fit-cover" loading="lazy" />
 					</a>
 					<div class="g-col-7 g-col-lg-12 pe-3">
 						<h3 class="h5 fw-normal mb-1"><a class="link-light text-decoration-none" href={story.url}>{story.frontmatter.title}</a></h3>
 						<p class="mono small text-uppercase text-secondary mb-2">{story.frontmatter.category}</p>
-						<p class="home-story-excerpt mb-0">{story.frontmatter.excerpt}</p>
+						<p class="home-story-excerpt lh-sm mb-0">{story.frontmatter.excerpt}</p>
 					</div>
 				</article>
 			))}
@@ -125,8 +140,8 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	</section>
 
 	<!-- Support -->
-	<section id="support-team" class="home-support d-flex align-items-center px-4 py-5">
-		<div>
+	<section id="support-team" class="home-support d-flex align-items-center py-5">
+		<div class="px-4 px-lg-0">
 			<h2 class="fw-normal mb-4">Help us reach<br />the next start line.</h2>
 			<p class="small mb-3">Your support helps with race fees, gear, and travel.<br />Partner with Team Dirt and help us keep racing.</p>
 			<a href="/support" class="btn btn-warning rounded-0 px-3 py-2 fw-medium">Support Team Dirt <img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></a>
@@ -135,7 +150,7 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 </BaseLayout>
 
 <script>
-	const gallery = document.getElementById("teamGallery");
+	const gallery = document.getElementById("team-gallery");
 	const scrollGallery = (direction: number) => {
 		if (!gallery) return;
 		const firstCard = gallery.firstElementChild;
@@ -143,6 +158,6 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 		const step = (firstCard?.getBoundingClientRect().width ?? gallery.clientWidth) + gap;
 		gallery.scrollBy({ left: direction * step, behavior: "smooth" });
 	};
-	document.getElementById("teamGalleryPrev")?.addEventListener("click", () => scrollGallery(-1));
-	document.getElementById("teamGalleryNext")?.addEventListener("click", () => scrollGallery(1));
+	document.getElementById("team-gallery-prev")?.addEventListener("click", () => scrollGallery(-1));
+	document.getElementById("team-gallery-next")?.addEventListener("click", () => scrollGallery(1));
 </script>

@@ -22,7 +22,7 @@ Stepping in at the last minute was Daniella, a young athlete from Ormoc City who
 With Daniella (15), Jobe (17), and Lilik (21) on the team, our roster was largely made up of young racers eager to prove themselves. Guiding them were the experience and leadership of Gil and Janix, while Nick and Sir Theody served as support crew throughout the event.
 
 <!-- Carousel 1 -->
-<div id="carousel1" class="carousel slide mb-5 mt-5" data-bs-ride="false">
+<div id="carousel-1" class="carousel slide mb-5 mt-5" data-bs-ride="false">
 <div class="carousel-inner">
 <div class="carousel-item active">
     <img src="/assets/img/blog/2026-palompon/1.jpg" class="d-block w-100" alt="Palompon Race Photos">
@@ -45,11 +45,11 @@ With Daniella (15), Jobe (17), and Lilik (21) on the team, our roster was largel
 </div>
 </div>
 
-<button class="carousel-control-prev" type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+<button class="carousel-control-prev" type="button" data-bs-target="#carousel-1" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
 </button>
-<button class="carousel-control-next" type="button" data-bs-target="#carousel1" data-bs-slide="next">
+<button class="carousel-control-next" type="button" data-bs-target="#carousel-1" data-bs-slide="next">
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
 </button>
@@ -109,7 +109,7 @@ Our advantage stood at just **1 minute and 34 seconds**.
 *But a lead is a lead*.
 
 <!-- Carousel 2 -->
-<div id="carousel2" class="carousel slide mb-5 mt-5" data-bs-ride="false">
+<div id="carousel-2" class="carousel slide mb-5 mt-5" data-bs-ride="false">
 <div class="carousel-inner">
 <div class="carousel-item active">
     <img src="/assets/img/blog/2026-palompon/6.jpg" class="d-block w-100" alt="Palompon Race Photos">
@@ -128,11 +128,11 @@ Our advantage stood at just **1 minute and 34 seconds**.
 </div>
 </div>
 
-<button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+<button class="carousel-control-prev" type="button" data-bs-target="#carousel-2" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
 </button>
-<button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+<button class="carousel-control-next" type="button" data-bs-target="#carousel-2" data-bs-slide="next">
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
 </button>
