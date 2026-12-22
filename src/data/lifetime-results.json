@@ -1,4 +1,4 @@
-[
+(
   {
     "Race ": "Raid Tanawan Adventure Race",
     "Date": "August 2009",
@@ -420,7 +420,7 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core] Peñero, Viojan, Aguilos",
+    "Racer ": "(Dirt Core) Peñero, Viojan, Aguilos",
     "Result": "Champion"
   },
 
@@ -429,7 +429,7 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Potentials] Rosales, Velasco, Benson",
+    "Racer ": "(Dirt Potentials) Rosales, Velasco, Benson",
     "Result": "3rd"
   },
 
@@ -438,7 +438,7 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core] Aguilos, Viojan",
+    "Racer ": "(Dirt Core) Aguilos, Viojan",
     "Result": "Champion"
   },
 
@@ -447,7 +447,7 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core] Peñero, Lacaba",
+    "Racer ": "(Dirt Core) Peñero, Lacaba",
     "Result": "2nd"
   },
 
@@ -456,27 +456,27 @@
     "Date": "June 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Potentials] Rosales, Labrador",
+    "Racer ": "(Dirt Potentials) Rosales, Labrador",
     "Result": "DNF"
-  }
+  },
 
   {
     "Race ": "Siempre Samboan Adventure Race",
     "Date": "September 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core B] Velasco, Rosales, Lacaba",
+    "Racer ": "(Dirt Core B) Velasco, Rosales, Lacaba",
     "Result": "2nd"
-  }
+  },
 
   {
     "Race ": "Siempre Samboan Adventure Race",
     "Date": "September 2026",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "[Dirt Core A] Peñero, Viojan, Aguilos",
+    "Racer ": "(Dirt Core A) Peñero, Viojan, Aguilos",
     "Result": "4th"
-  }
+  },
 
   {
     "Race ": "Macrohon Trail",
@@ -485,7 +485,7 @@
     "Category": "30Km",
     "Racer ": "Peñero",
     "Result": "2nd"
-  }
+  },
 
   {
     "Race ": "Macrohon Trail",
@@ -494,7 +494,7 @@
     "Category": "30Km",
     "Racer ": "Aguilos",
     "Result": "17th"
-  }
+  },
 
   {
     "Race ": "Sinirangan Trail Fest",
@@ -503,7 +503,7 @@
     "Category": "32Km",
     "Racer ": "Peñero",
     "Result": "Champion"
-  }
+  },
 
   {
     "Race ": "Sinirangan Trail Fest",
@@ -512,7 +512,7 @@
     "Category": "15Km",
     "Racer ": "Barbosa",
     "Result": "4th"
-  }
+  },
 
   {
     "Race ": "Sinirangan Trail Fest",
@@ -522,4 +522,4 @@
     "Racer ": "Labrador",
     "Result": "4th"
   }
-]
+)
