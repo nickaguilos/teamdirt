@@ -1,63 +1,145 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const pageTitle = "Team Dirt: Endurance Team From Eastern Visayas, Philippines"
+const pageTitle = "Team Dirt | Adventure Racing in Eastern Visayas";
+const heroSlides = [
+	{ src: "/assets/img/hero/homepage-hero-1.jpg", alt: "Team Dirt celebrating with the Philippine flag" },
+	{ src: "/assets/img/hero/homepage-hero-2.jpg", alt: "Team Dirt cyclists on a palm-lined road" },
+	{ src: "/assets/img/hero/homepage-hero-3.jpg", alt: "Team Dirt racers at a night race finish" },
+	{ src: "/assets/img/hero/homepage-hero-4.jpg", alt: "Adventure racers running together" },
+	{ src: "/assets/img/hero/homepage-hero-5.jpg", alt: "Team Dirt racers on a forest course" },
+];
 ---
 
-<BaseLayout 
-	pageTitle = {pageTitle} ,
-	bodyId = "home",
-	bodyClass="teamdirt grid p-4 m-auto"
+<BaseLayout
+	pageTitle={pageTitle}
+	pageDescription="Meet Team Dirt, an adventure racing team from Eastern Visayas, Philippines. Explore our races, stories, and ways to support the team."
+	bodyId="home"
+	bodyClass="teamdirt grid m-auto"
 >
-
-	<div id="hero" class="d-flex justify-content-evenly align-items-start">
-		<img src="/assets/img/hero/homepage-hero-1.jpg" alt="Image of Team Dirt at the La Routa finish line" class="w-75">
-		<!-- <img src="/public/assets/img/hero/homepage-hero-2.jpg" alt="Image of Team Dirt on MTBs"> -->
-	</div>
-	<div id="nameplate" class="text-center">
-		<h1 class="fw-bold">{pageTitle}</h1>
-		<hr>
-		<p>
-			Team Dirt is an adventure racing and outdoor endurance team from Eastern Visayas, Philippines.
-		</p>
-
-		<p>
-			We race, explore, and build events that bring people outdoors — from mountain trails to coastal towns — carrying the same spirit of teamwork, movement, and discovery wherever we go.
-		</p>
-
-		<p>
-			We train together, compete across the country and beyond, and create opportunities for others to experience the same wild joy of being out there.
-		</p>
-
-		<a href="/support" class="btn btn-primary">Support Team Dirt -></a> 
-	</div>
-
-	<hr>
-
-	<!-- Upcoming Races -->
-	<section id="upcoming-races" class="py-5">
-		<h2 class="fw-bold">Upcoming Races</h2>
-		<ul class="list-unstyled">
-			<li class="d-flex justify-content-between border-bottom py-2"><span class="fw-medium">Samboan Waterfalls Dash Adventure Race</span> <span>September 27, 2026</span></li>
-		</ul>
-
-		<!-- <a href="/race-lineup" class="btn btn-primary">View All Races -></a> -->
-	</section>
-
-	<hr>
-
-	<section id="sponsors" class="py-5">
-		<h2 class="fw-bold">Our Sponsors</h2>
-
-		<div class="d-grid my-5">
-			<img src="/assets/img/logos/sponsors/black/pitman.png" alt="" class="">
-			<img src="/assets/img/logos/sponsors/black/rox.png" alt="" class="">
-			<img src="/assets/img/logos/sponsors/black/tita-tings.png" alt="" class="">
-			<img src="/assets/img/logos/sponsors/black/autodeal.png" alt="" class="">
-			<img src="/assets/img/logos/sponsors/black/the-farmacy.png" alt="" class="">
+	<section id="hero" class="home-hero text-center text-white">
+		<div id="homeHeroCarousel" class="carousel slide carousel-fade home-hero-carousel" data-bs-ride="carousel" data-bs-interval="5000" aria-label="Team Dirt race photos">
+			<div class="carousel-indicators">
+				{heroSlides.map((slide, index) => (
+					<button type="button" data-bs-target="#homeHeroCarousel" data-bs-slide-to={index} class:list={{ active: index === 0 }} aria-current={index === 0 ? "true" : undefined} aria-label={`Show photo ${index + 1}`}></button>
+				))}
+			</div>
+			<div class="carousel-inner">
+				{heroSlides.map((slide, index) => (
+					<div class:list={["carousel-item", { active: index === 0 }]}>
+						<img src={slide.src} alt={slide.alt} class="d-block w-100" loading={index === 0 ? "eager" : "lazy"} fetchpriority={index === 0 ? "high" : undefined} />
+					</div>
+				))}
+			</div>
+			<button class="carousel-control-prev" type="button" data-bs-target="#homeHeroCarousel" data-bs-slide="prev">
+				<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Previous photo</span>
+			</button>
+			<button class="carousel-control-next" type="button" data-bs-target="#homeHeroCarousel" data-bs-slide="next">
+				<span class="carousel-control-next-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Next photo</span>
+			</button>
 		</div>
-
-		<a href="/support" class="btn btn-primary">Become A Sponsor -></a>
+		<div class="home-hero-content d-flex flex-column justify-content-between align-items-center">
+			<div class="home-hero-intro container px-4">
+				<h1 class="mb-1">We Are Dirt</h1>
+				<p class="mb-0">An adventure racing team from<br class="d-sm-none" /> Eastern Visayas, Philippines.</p>
+			</div>
+			<div class="home-hero-bottom container px-4">
+				<p>11.24° N × 125.00° E</p>
+				<p class="mb-2">Adventure racing &middot; Philippines</p>
+				<a href="/team-composition" class="btn btn-primary">Our Story</a>
+			</div>
+		</div>
 	</section>
 
+	<section id="meet-the-team" class="home-team text-white text-center">
+		<div class="container">
+			<h2 class="mb-1"></h2>
+			<p class="home-section-lead mx-auto mb-4">Meet the racers that build up Team Dirt</p>
+			<div class="home-team-gallery d-flex gap-2 gap-md-3 mb-4" aria-label="Team Dirt racers">
+				<img src="/assets/img/avatars/avatar-erika.jpg" alt="Team Dirt racer Erika" loading="lazy" />
+				<img src="/assets/img/avatars/avatar-gil.jpg" alt="Team Dirt racer Gil" loading="lazy" />
+				<img src="/assets/img/avatars/avatar-nick.jpg" alt="Team Dirt racer Nick" loading="lazy" />
+			</div>
+			<a href="/team-composition" class="btn btn-outline-light home-button">Meet the racers</a>
+		</div>
+	</section>
+
+	<section id="shared-races" class="home-races">
+		<div class="container">
+			<p class="home-eyebrow text-muted mb-3">On the course</p>
+			<h2 class="mb-3">The races we’ve shared.</h2>
+			<div class="grid home-content-grid gap-4 align-items-start">
+				<div class="g-col-12 g-col-lg-7">
+					<img class="home-race-photo w-100" src="/assets/img/blog/2025-samboan/7.jpg" alt="Team Dirt at the Samboan Waterfalls Dash finish line" loading="lazy" />
+					<p class="home-muted mt-3 mb-0">Highlights from our 2025 season.</p>
+				</div>
+				<div class="g-col-12 g-col-lg-5">
+					<div class="home-result d-flex align-items-center gap-4 py-4 border-bottom">
+						<strong class="home-result-place">1st</strong>
+						<div><h3 class="mb-1">Ormoc Eco Adventure</h3><p class="home-muted mb-0">June 2025 / Team Dirt</p></div>
+					</div>
+					<div class="home-result d-flex align-items-center gap-4 py-4">
+						<strong class="home-result-place">2nd</strong>
+						<div><h3 class="mb-1">Samboan Waterfalls Dash</h3><p class="home-muted mb-0">September 2025 / Team Dirt</p></div>
+					</div>
+					<a href="/results" class="btn btn-outline-dark home-button mt-2">View race results</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="race-reels" class="home-reels text-white">
+		<div class="container">
+			<div class="grid home-content-grid gap-4 gap-lg-5 align-items-center">
+				<div class="g-col-12 g-col-lg-5">
+					<p class="home-eyebrow text-warning mb-3">Race reels</p>
+					<h2 class="mb-3">The race, in their words.</h2>
+					<p class="home-muted mb-3">The decisions, hard parts, and small moments you don’t see in the results. Hear it straight from our racers.</p>
+					<a href="https://www.facebook.com/teamdirt.ph/videos" class="btn btn-warning home-button">Watch Race Reels</a>
+				</div>
+				<div class="g-col-12 g-col-lg-7">
+					<a class="home-reel-image d-block position-relative" href="https://www.facebook.com/teamdirt.ph/videos" aria-label="Watch Team Dirt Race Reels on Facebook">
+						<img class="w-100" src="/assets/img/blog/2026-palompon/hero-5.jpg" alt="Team Dirt racers talking after the Palompon and Matag-ob race" loading="lazy" />
+						<span class="home-play" aria-hidden="true">▶</span>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="team-stories" class="home-stories">
+		<div class="container">
+			<p class="home-eyebrow text-muted mb-3">From the team</p>
+			<h2 class="mb-2">Stories from the course.</h2>
+			<p class="home-muted mb-4">Race reports and the days in between.</p>
+			<div class="grid home-content-grid gap-5">
+				<article class="g-col-12 g-col-md-6">
+					<a href="/blog/mind-over-matter-2026-race-report"><img class="home-story-photo w-100" src="/assets/img/blog/2026-palompon/7.jpg" alt="Team Dirt racers in Palompon and Matag-ob" loading="lazy" /></a>
+					<p class="home-eyebrow home-muted mt-3 mb-3">Race report / Palompon &amp; Matag-ob</p>
+					<h3>Mind Over Matter.</h3>
+					<p class="home-muted">Two days of racing across Palompon and Matag-ob, and the work we put in as a team.</p>
+					<a href="/blog/mind-over-matter-2026-race-report" class="btn btn-outline-dark home-button">Read story</a>
+				</article>
+				<article class="g-col-12 g-col-md-6">
+					<a href="/blog/taragobay-ar-race-report"><img class="home-story-photo w-100" src="/assets/img/blog/2026-taragobay/hero/hero-4.jpg" alt="Racers at the Taragobay Adventure Race" loading="lazy" /></a>
+					<p class="home-eyebrow home-muted mt-3 mb-3">Race report / Palapag</p>
+					<h3>Taragobay Adventure Race.</h3>
+					<p class="home-muted">A look back at a course that tested our navigation, decisions, and teamwork.</p>
+					<a href="/blog/taragobay-ar-race-report" class="btn btn-outline-dark home-button">Read story</a>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section id="support-team" class="home-support text-white">
+		<div class="container">
+			<p class="home-eyebrow text-warning mb-3">Be part of the team’s next chapter</p>
+			<h2 class="mb-3">Help us reach<br />the next start line.</h2>
+			<p class="home-muted mb-3">Your support helps with race fees, gear, and travel.<br class="d-none d-md-inline" /> Partner with Team Dirt and help us keep racing.</p>
+			<a href="/support" class="btn btn-warning home-button">Support Team Dirt</a>
+			<p class="home-support-note mt-3 mb-0">For sponsorships and partnerships</p>
+		</div>
+	</section>
 </BaseLayout>

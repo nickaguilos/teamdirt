@@ -1,8 +1,28 @@
 ---
-
+const isHome = Astro.url.pathname === "/";
 ---
 
 <!-- Site Footer -->
+{isHome ? (
+	<footer id="site-footer" class="home-footer">
+		<div class="home-footer-brand">
+			<a href="/" aria-label="Team Dirt homepage"><img src="/assets/img/logo-dirt-racing-logo-black.png" alt="Team Dirt" /></a>
+			<p class="home-footer-label">With support from</p>
+			<p class="home-footer-primary">R.O.X. &nbsp;/&nbsp; Pitman &nbsp;/&nbsp; Tita Ting's Turmeric</p>
+			<p class="home-footer-secondary">AutoDeal · Piktaw · The Farmacy · Coach Jedi</p>
+		</div>
+		<div class="home-footer-links">
+			<a href="https://facebook.com/teamdirt.ph">Facebook</a>
+			<a href="https://instagram.com/teamdirt.ph">Instagram</a>
+			<a href="/support">Contact</a>
+			<div class="home-footer-minor">
+				<a href="/blog">Team stories</a>
+				<a href="/events">Events &amp; community</a>
+			</div>
+			<p class="home-footer-copyright">© 2026 Team Dirt. &nbsp;#WEAREDIRT</p>
+		</div>
+	</footer>
+) : (
 <footer id="site-footer" class="border-top pt-5 pb-5">
     <div>
             Copyright &copy; 2026 Team Dirt. <br>All Rights Reserved <br>
@@ -34,3 +54,4 @@
 
         </ul>
 </footer>
+)}
