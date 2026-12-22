@@ -1,0 +1,10 @@
+# Apply only to staging and Cloudflare Pages hostnames.
+# Keep the production domain teamdirt.ph indexable.
+https://staging.teamdirt.ph/*
+  X-Robots-Tag: noindex
+
+https://teamdirt.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.teamdirt.pages.dev/*
+  X-Robots-Tag: noindex

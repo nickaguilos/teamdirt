@@ -3,6 +3,7 @@ document.getElementById('menuBtn')?.addEventListener('click',()=>{
   if(!m) return;
   m.classList.toggle('hidden');
 });
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
 
 // import '/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js';

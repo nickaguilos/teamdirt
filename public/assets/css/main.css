@@ -11385,298 +11385,151 @@ figcaption {
 
 #home.teamdirt {
   max-width: 1440px;
-  padding: 0;
   --bs-gap: 0;
+  background: #141414;
+  color: #f5f5f5;
 }
 #home.teamdirt #site-head {
-  background: #050505;
-  border: 0 !important;
-  min-height: 80px;
-  padding: 1rem 2rem !important;
   z-index: 10;
+  min-height: 74px;
+  background: #141414;
+  border-color: #202020 !important;
 }
 #home.teamdirt #site-head #logo {
-  filter: invert(1);
+  width: 27px;
+  height: 41px;
 }
 #home.teamdirt #site-head .menu-toggle span {
   background: #fff;
   height: 2px;
 }
 #home.teamdirt #site-head #site-nav {
-  background: #111;
-  border: 1px solid #333;
-  color: #fff;
-  z-index: 1;
+  background: #141414;
+  border-color: #333;
 }
 #home.teamdirt #site-head #site-nav a {
   color: #fff;
 }
 #home.teamdirt #site-body {
   min-width: 0;
+  padding: 0 0.5rem 16rem;
 }
-#home.teamdirt section > .container {
-  max-width: 1160px;
+#home.teamdirt .home-section-heading {
+  padding-left: clamp(2rem, 12.4vw, 5rem);
+  padding-right: 1.375rem;
+}
+#home.teamdirt h2 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+#home.teamdirt .home-hero h1 {
+  font-size: clamp(3rem, 6vw, 6rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+#home.teamdirt .home-hero p {
+  max-width: 340px;
+  line-height: 1.2;
+}
+#home.teamdirt .home-hero .home-hero-photo {
+  aspect-ratio: 386/473;
+  object-fit: cover;
+}
+#home.teamdirt .home-team-gallery {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+#home.teamdirt .home-team-gallery::-webkit-scrollbar {
+  display: none;
+}
+#home.teamdirt .home-team-gallery a {
+  width: 69.2%;
+  scroll-snap-align: start;
+}
+#home.teamdirt .home-team-gallery img {
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+#home.teamdirt .home-result-arrow {
+  flex: 0 0 24%;
+  line-height: 1;
+}
+#home.teamdirt .home-result-arrow img {
+  transform: rotate(45deg);
+  filter: invert(1);
+}
+#home.teamdirt #race-lineup p {
+  line-height: 1.2;
 }
 #home.teamdirt .home-content-grid {
   --bs-columns: 12;
 }
-#home.teamdirt .home-muted {
-  color: #777;
+#home.teamdirt .home-blog {
+  background: #292929;
 }
-#home.teamdirt .home-eyebrow {
-  font-size: 0.65rem;
-  font-weight: 500;
-  text-transform: uppercase;
+#home.teamdirt .home-blog > .grid {
+  row-gap: 2rem !important;
 }
-#home.teamdirt .home-button {
-  border-radius: 4px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 0.75rem 1rem;
-}
-#home.teamdirt .home-hero {
-  min-height: 450px;
-  height: min(68vw, 700px);
-  overflow: hidden;
-  position: relative;
-  background: #080808;
-}
-#home.teamdirt .home-hero .home-hero-carousel,
-#home.teamdirt .home-hero .carousel-inner,
-#home.teamdirt .home-hero .carousel-item {
-  height: 100%;
-}
-#home.teamdirt .home-hero .home-hero-carousel {
-  position: absolute;
-  inset: 0;
-}
-#home.teamdirt .home-hero .carousel-item::after {
-  background: linear-gradient(180deg, rgb(0, 0, 0), rgba(0, 0, 0, 0.06) 43%, rgba(0, 0, 0, 0.91));
-  content: "";
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-}
-#home.teamdirt .home-hero .carousel-item img {
-  height: 100%;
+#home.teamdirt .home-blog img {
+  aspect-ratio: 1/1;
   object-fit: cover;
-  object-position: center 47%;
 }
-#home.teamdirt .home-hero .home-hero-content {
-  inset: 0;
-  padding: 2rem 0 4.5rem;
-  pointer-events: none;
-  position: absolute;
-  z-index: 2;
-}
-#home.teamdirt .home-hero .home-hero-content a {
-  pointer-events: auto;
-}
-#home.teamdirt .home-hero .carousel-control-prev,
-#home.teamdirt .home-hero .carousel-control-next {
-  width: 10%;
-}
-#home.teamdirt .home-hero .carousel-indicators {
-  bottom: 1rem;
-  gap: 0.4rem;
-  margin-bottom: 0;
-  z-index: 3;
-}
-#home.teamdirt .home-hero .carousel-indicators [data-bs-target] {
-  background-color: #fff;
-  height: 3px;
-  opacity: 0.55;
-  width: 24px;
-}
-#home.teamdirt .home-hero .carousel-indicators .active {
-  opacity: 1;
-}
-#home.teamdirt .home-hero h1 {
-  font-family: Lora, Georgia, serif;
-  font-size: clamp(2rem, 4vw, 4.25rem);
-  font-weight: 400;
-  letter-spacing: -0.04em;
-}
-#home.teamdirt .home-hero .home-hero-intro p {
-  font-size: 0.85rem;
-  line-height: 1.55;
-}
-#home.teamdirt .home-hero .home-coordinates {
-  font-size: 0.6rem;
-  font-weight: 700;
-}
-#home.teamdirt .home-team {
-  background: #000;
-  padding: 4rem 0;
-}
-#home.teamdirt .home-team .home-section-lead {
-  color: #b8b8b8;
-  font-size: 0.9rem;
-  max-width: 320px;
-}
-#home.teamdirt .home-team .home-team-gallery {
+#home.teamdirt .home-blog h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   overflow: hidden;
 }
-#home.teamdirt .home-team .home-team-gallery img {
-  aspect-ratio: 3/4;
-  flex: 1 1 0;
-  min-width: 0;
-  object-fit: cover;
-  object-position: center top;
-}
-#home.teamdirt #race-lineup {
-  background: #f1f1f1;
-  padding: 4rem 0;
-}
-#home.teamdirt #race-lineup .home-race-photo {
-  aspect-ratio: 16/10;
-  object-fit: cover;
-}
-#home.teamdirt .home-reels {
-  background: #1a1a1a;
-  padding: 4rem 0;
-}
-#home.teamdirt .home-reels .home-muted {
-  color: #aaa;
-  line-height: 1.6;
-}
-#home.teamdirt .home-reels .home-reel-image {
+#home.teamdirt .home-blog .home-story-excerpt {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
   overflow: hidden;
-}
-#home.teamdirt .home-reels .home-reel-image img {
-  aspect-ratio: 16/11;
-  object-fit: cover;
-}
-#home.teamdirt .home-reels .home-play {
-  align-items: center;
-  border: 1px solid #FFD000;
-  border-radius: 50%;
-  color: #FFD000;
-  display: flex;
-  font-size: 1.25rem;
-  height: 52px;
-  justify-content: center;
-  left: 50%;
-  padding-left: 4px;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 52px;
-}
-#home.teamdirt .home-stories {
-  padding: 4rem 0 5rem;
-}
-#home.teamdirt .home-stories .home-story-photo {
-  aspect-ratio: 16/10;
-  object-fit: cover;
-}
-#home.teamdirt .home-stories article h3 {
-  font-size: 1.2rem;
-  font-weight: 500;
-}
-#home.teamdirt .home-stories article > p:not(.home-eyebrow) {
-  font-size: 0.85rem;
-  line-height: 1.6;
-}
-#home.teamdirt .home-blog article {
-  min-width: 0;
+  line-height: 1.25;
 }
 #home.teamdirt .home-support {
-  background: #080808;
-  padding: 4rem 0;
-}
-#home.teamdirt .home-support .home-muted {
-  color: #aaa;
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-#home.teamdirt .home-support .home-support-note {
-  color: #aaa;
-  font-size: 0.7rem;
+  min-height: 465px;
+  background: #0b0b0b;
 }
 #home.teamdirt #site-footer {
   background: #fff;
-  border: 0 !important;
+  color: #141414;
   display: block;
-  padding: 3rem max(2rem, (100% - 1160px) / 2) !important;
 }
 #home.teamdirt #site-footer .home-footer-brand img {
-  width: 42px;
-  height: auto;
-  margin-bottom: 2rem;
-}
-#home.teamdirt #site-footer .home-footer-label {
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  color: #777;
-  margin-bottom: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-primary {
-  font-size: 0.8rem;
-  margin-bottom: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-secondary {
-  color: #777;
-  font-size: 0.7rem;
-  margin-bottom: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-links {
-  border-top: 1px solid #d3d3d3;
-  padding-top: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-links > a {
-  margin-right: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-minor {
-  margin-top: 1.5rem;
-}
-#home.teamdirt #site-footer .home-footer-minor a {
-  color: #777;
-  margin-right: 1rem;
-}
-#home.teamdirt #site-footer .home-footer-copyright {
-  color: #777;
-  font-size: 0.65rem;
-  margin: 2rem 0 0;
+  width: 32px;
+  filter: brightness(0);
 }
 #home.teamdirt #site-footer a {
-  color: #111;
-  font-size: 0.8rem;
-  text-decoration: none;
+  color: inherit;
 }
-@media (max-width: 767.98px) {
-  #home.teamdirt #site-head {
-    padding: 1rem !important;
+@media (min-width: 992px) {
+  #home.teamdirt #site-body {
+    padding-inline: 1.5rem;
+    padding-bottom: 8rem;
   }
-  #home.teamdirt section > .container {
-    padding-left: 2rem;
-    padding-right: 2rem;
+  #home.teamdirt .home-section-heading {
+    padding-left: 5rem;
+    padding-right: 5rem;
   }
-  #home.teamdirt .home-hero {
-    height: 60vh;
+  #home.teamdirt .home-hero .home-hero-photo {
+    aspect-ratio: 16/7;
   }
-  #home.teamdirt .home-hero .home-hero-content {
-    padding: 1.75rem 0 4rem;
+  #home.teamdirt .home-team-gallery a {
+    width: calc((100% - 2rem) / 3);
   }
-  #home.teamdirt .home-hero .carousel-control-prev,
-  #home.teamdirt .home-hero .carousel-control-next {
-    width: 8%;
+  #home.teamdirt #race-lineup ul {
+    margin-inline: 5rem;
   }
-  #home.teamdirt .home-team {
-    padding: 3.5rem 0 4rem;
+  #home.teamdirt #race-lineup .home-result-arrow {
+    flex-basis: 12%;
   }
-  #home.teamdirt .home-races,
-  #home.teamdirt .home-reels,
-  #home.teamdirt .home-stories,
+  #home.teamdirt .home-blog article {
+    padding: 0 1rem;
+  }
   #home.teamdirt .home-support {
-    padding-top: 3.25rem;
-    padding-bottom: 3.25rem;
-  }
-  #home.teamdirt .home-races .home-result-place {
-    flex-basis: 60px;
-  }
-  #home.teamdirt #site-footer {
-    padding: 2rem !important;
+    padding-inline: 5rem !important;
   }
 }
 

@@ -4,22 +4,24 @@ const isHome = Astro.url.pathname === "/";
 
 <!-- Site Footer -->
 {isHome ? (
-	<footer id="site-footer" class="home-footer">
-		<div class="home-footer-brand">
-			<a href="/" aria-label="Team Dirt homepage"><img src="/assets/img/logo-dirt-racing-logo-black.png" alt="Team Dirt" /></a>
-			<p class="home-footer-label">With support from</p>
-			<p class="home-footer-primary">R.O.X. &nbsp;/&nbsp; Pitman &nbsp;/&nbsp; Tita Ting's Turmeric</p>
-			<p class="home-footer-secondary">AutoDeal · Piktaw · The Farmacy · Coach Jedi</p>
+	<footer id="site-footer" class="home-footer p-4 p-lg-5">
+		<div class="home-footer-brand mb-4">
+			<a href="/" aria-label="Team Dirt homepage"><img src="/assets/img/logo-dirt-v2-white.svg" alt="Team Dirt" class="mb-4" /></a>
+			<p class="small text-uppercase text-secondary fw-semibold mb-4">With support from</p>
+			<p class="mono small text-uppercase mb-4">R.O.X. &nbsp; / &nbsp; Pitman &nbsp; / &nbsp; Tita Ting's Turmeric</p>
+			<p class="mono small text-uppercase text-secondary mb-0">AutoDeal · Piktaw · The Farmacy · Coach Jedi</p>
 		</div>
-		<div class="home-footer-links">
-			<a href="https://facebook.com/teamdirt.ph">Facebook</a>
-			<a href="https://instagram.com/teamdirt.ph">Instagram</a>
-			<a href="/support">Contact</a>
-			<div class="home-footer-minor">
-				<a href="/blog">Team stories</a>
-				<a href="/events">Events &amp; community</a>
+		<div class="border-top pt-4">
+			<div class="d-flex flex-wrap gap-4 mono small text-uppercase mb-4">
+				<a class="text-decoration-none" href="https://facebook.com/teamdirt.ph">Facebook</a>
+				<a class="text-decoration-none" href="https://instagram.com/teamdirt.ph">Instagram</a>
+				<a class="text-decoration-none" href="/support">Contact</a>
 			</div>
-			<p class="home-footer-copyright">© 2026 Team Dirt. &nbsp;#WEAREDIRT</p>
+			<div class="d-flex flex-wrap gap-4 small text-secondary mb-4">
+				<a class="text-decoration-none" href="/blog">Team stories</a>
+				<a class="text-decoration-none" href="/events">Events &amp; community</a>
+			</div>
+			<p class="small text-secondary mb-0">© 2026 Team Dirt</p>
 		</div>
 	</footer>
 ) : (
