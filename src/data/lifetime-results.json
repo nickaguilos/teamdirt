@@ -521,5 +521,32 @@
     "Category": "15Km",
     "Racer ": "Labrador",
     "Result": "4th"
+  },
+
+  {
+    "Race ": "Jingle All The Waypoint",
+    "Date": "December 2026",
+    "Race Type": "Rogaine",
+    "Category": "",
+    "Racer ": "(Dirt Core B) Peñero, Barbosa",
+    "Result": "Champion"
+  },
+
+  {
+    "Race ": "Jingle All The Waypoint",
+    "Date": "December 2026",
+    "Race Type": "Rogaine",
+    "Category": "",
+    "Racer ": "(Dirt Core A) Aguilos, Velasco",
+    "Result": "2nd"
+  },
+
+  {
+    "Race ": "Jingle All The Waypoint",
+    "Date": "December 2026",
+    "Race Type": "Rogaine",
+    "Category": "",
+    "Racer ": "(Dirt Core C) Rosales, Lacaba",
+    "Result": "3rd"
   }
 ]
