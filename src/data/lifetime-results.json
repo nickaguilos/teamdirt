@@ -1,4 +1,4 @@
-(
+[
   {
     "Race ": "Raid Tanawan Adventure Race",
     "Date": "August 2009",
@@ -258,7 +258,7 @@
     "Date": "May 2025",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "(Team Dirt) Peñero ",
+    "Racer ": "(Team Dirt) Peñero, Sabarre",
     "Result": "4th"
   },
   {
@@ -274,7 +274,7 @@
     "Date": "June 2025",
     "Race Type": "AR",
     "Category": "",
-    "Racer ": "(Team Dirt) Peñero, Viojan",
+    "Racer ": "(Team Dirt) Peñero, Viojan, Sabarre",
     "Result": "Champion"
   },
   {
@@ -522,4 +522,4 @@
     "Racer ": "Labrador",
     "Result": "4th"
   }
-)
+]
