@@ -14,7 +14,6 @@ $primary: #FFD000;
 		z-index: 10;
 
 		#logo {
-			width: 42px;
 			filter: invert(1);
 		}
 
@@ -45,13 +44,6 @@ $primary: #FFD000;
 
 	.home-content-grid {
 		--bs-columns: 12;
-	}
-
-	h2 {
-		font-size: clamp(1.5rem, 3vw, 2.6rem);
-		font-weight: 500;
-		letter-spacing: -0.035em;
-		line-height: 1.15;
 	}
 
 	.home-muted {
@@ -181,27 +173,13 @@ $primary: #FFD000;
 		}
 	}
 
-	.home-races {
+	#race-lineup {
 		background: #f1f1f1;
 		padding: 4rem 0;
 
 		.home-race-photo {
 			aspect-ratio: 16 / 10;
 			object-fit: cover;
-		}
-
-		.home-result-place {
-			flex: 0 0 76px;
-			font-size: 1rem;
-		}
-
-		.home-result h3 {
-			font-size: .95rem;
-			font-weight: 500;
-		}
-
-		.home-result p {
-			font-size: .75rem;
 		}
 	}
 
@@ -258,6 +236,10 @@ $primary: #FFD000;
 			font-size: .85rem;
 			line-height: 1.6;
 		}
+	}
+
+	.home-blog article {
+		min-width: 0;
 	}
 
 	.home-support {
@@ -348,7 +330,7 @@ $primary: #FFD000;
 		}
 
 		.home-hero {
-			height: 450px;
+			height: 60vh;
 
 			.home-hero-content {
 				padding: 1.75rem 0 4rem;

@@ -11220,11 +11220,15 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+:root {
+  background-color: #000;
+}
+
 .teamdirt {
   --bs-columns: 6;
   font-family: Inter, sans-serif;
   max-width: 1200px;
-  background-color: #ffffff;
+  background-color: #000;
 }
 .teamdirt.grid {
   grid-template-areas: "head head head head head head" "body body body body body body" "foot foot foot foot foot foot";
@@ -11332,8 +11336,8 @@ figcaption {
   }
 }
 #site-head .menu-toggle {
-  width: 30px;
-  height: 16px;
+  width: 24px;
+  height: 14px;
   position: relative;
   border: none;
   background: none;
@@ -11392,7 +11396,6 @@ figcaption {
   z-index: 10;
 }
 #home.teamdirt #site-head #logo {
-  width: 42px;
   filter: invert(1);
 }
 #home.teamdirt #site-head .menu-toggle span {
@@ -11416,12 +11419,6 @@ figcaption {
 }
 #home.teamdirt .home-content-grid {
   --bs-columns: 12;
-}
-#home.teamdirt h2 {
-  font-size: clamp(1.5rem, 3vw, 2.6rem);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  line-height: 1.15;
 }
 #home.teamdirt .home-muted {
   color: #777;
@@ -11527,24 +11524,13 @@ figcaption {
   object-fit: cover;
   object-position: center top;
 }
-#home.teamdirt .home-races {
+#home.teamdirt #race-lineup {
   background: #f1f1f1;
   padding: 4rem 0;
 }
-#home.teamdirt .home-races .home-race-photo {
+#home.teamdirt #race-lineup .home-race-photo {
   aspect-ratio: 16/10;
   object-fit: cover;
-}
-#home.teamdirt .home-races .home-result-place {
-  flex: 0 0 76px;
-  font-size: 1rem;
-}
-#home.teamdirt .home-races .home-result h3 {
-  font-size: 0.95rem;
-  font-weight: 500;
-}
-#home.teamdirt .home-races .home-result p {
-  font-size: 0.75rem;
 }
 #home.teamdirt .home-reels {
   background: #1a1a1a;
@@ -11591,6 +11577,9 @@ figcaption {
 #home.teamdirt .home-stories article > p:not(.home-eyebrow) {
   font-size: 0.85rem;
   line-height: 1.6;
+}
+#home.teamdirt .home-blog article {
+  min-width: 0;
 }
 #home.teamdirt .home-support {
   background: #080808;
@@ -11664,7 +11653,7 @@ figcaption {
     padding-right: 2rem;
   }
   #home.teamdirt .home-hero {
-    height: 450px;
+    height: 60vh;
   }
   #home.teamdirt .home-hero .home-hero-content {
     padding: 1.75rem 0 4rem;
@@ -11843,3 +11832,5 @@ figcaption {
     display: none;
   }
 }
+
+/*# sourceMappingURL=main.css.map */
