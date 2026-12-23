@@ -1,10 +1,13 @@
 #site-head {
 	grid-area: head;
 	position: relative;
+	z-index: 10;
+	min-height: 74px;
 
 	#logo {
-        width: 40px;
-    }
+		width: 27px;
+		height: 41px;
+	}
 
 	@media screen and (max-width: 699px) {
 		position: static;
@@ -61,7 +64,8 @@
 		position: absolute;
 		left: 0;
 		width: 100%;
-		height: 3px;
+		height: 2px;
+		background: #111;
 		transition: all 0.3s ease;
 	}
 
@@ -83,4 +87,7 @@
 		transform: rotate(-45deg);
 		bottom: 10px;
 	}
+}
+.teamdirt:not(#home) #site-head {
+	margin: -1.5rem -1.5rem 0;
 }

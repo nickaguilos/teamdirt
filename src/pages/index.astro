@@ -48,7 +48,9 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 		<div class="home-section-heading py-5">
 			<h1 class="display-5 fw-medium mb-4">Team Dirt</h1>
 			<div class="d-flex align-items-end justify-content-between gap-3">
-				<p class="mb-0">Multisport endurance and adventure team from Eastern Visayas, Philippines</p>
+				<p class="mb-0">
+					Multisport endurance and adventure team from Eastern Visayas, Philippines
+				</p>
 				<a href="/team-composition" class="btn btn-warning rounded-0 text-nowrap py-2 px-3">Our Story <img src={`${icons}/arrow-right.svg`} alt="" width="15" height="15" /></a>
 			</div>
 		</div>
@@ -75,7 +77,9 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	<section id="meet-the-team" class="home-team">
 		<div class="home-section-heading py-5">
 			<h2 class="mb-1 fw-normal">Meet the team</h2>
-			<p class="mb-0">Multisport athletes from Eastern Visayas</p>
+			<p class="mb-0">
+				Different sports backgrounds, singular team. <br>Meet the racers behind Team Dirt
+			</p>
 		</div>
 		<div class="position-relative">
 			<div id="team-gallery" class="home-team-gallery d-flex gap-3 overflow-auto" aria-label="Team Dirt racers" tabindex="0">
@@ -104,7 +108,7 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 		<ul class="list-unstyled mb-4">
 			{recentResults.map((result) => (
 				<li class="d-flex align-items-end gap-2 py-3">
-					<span class="home-result-arrow ps-3 lh-1" aria-hidden="true"><img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></span>
+					<span class="home-result-arrow ps-3 lh-1" aria-hidden="true"><img src={`${icons}/arrow-down-right-black.svg`} alt="" width="19" height="19" /></span>
 					<div class="flex-grow-1">
 						<h3 class="fs-6 fw-normal mb-1">{result["Race "].trim()}</h3>
 						<p class="mb-0 lh-sm">{result["Racer "].replace(/^\[[^\]]*\]\s*|^\([^)]*\)\s*/, "")}{result.Category ? `, ${result.Category}` : ""}</p>
@@ -145,6 +149,23 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 			<h2 class="fw-normal mb-4">Help us reach<br />the next start line.</h2>
 			<p class="small mb-3">Your support helps with race fees, gear, and travel.<br />Partner with Team Dirt and help us keep racing.</p>
 			<a href="/support" class="btn btn-warning rounded-0 px-3 py-2 fw-medium">Support Team Dirt <img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></a>
+		</div>
+	</section>
+
+	<!-- Sponsors -->
+	<section id="sponsors" class="home-sponsors py-5">
+		<div class="home-section-heading mb-4">
+			<h2 class="fw-normal mb-0">Our Sponsors</h2>
+		</div>
+		<div class="home-sponsors-grid px-4 px-lg-5 mb-4">
+			<img src="/assets/img/logos/sponsors/black/pitman.png" alt="Pitman Outdoors" loading="lazy" />
+			<img src="/assets/img/logos/sponsors/black/rox.png" alt="R.O.X. Philippines" loading="lazy" />
+			<img src="/assets/img/logos/sponsors/black/tita-tings.png" alt="Tita Ting's Turmeric" loading="lazy" />
+			<img src="/assets/img/logos/sponsors/black/autodeal.png" alt="AutoDeal" loading="lazy" />
+			<img src="/assets/img/logos/sponsors/black/the-farmacy.png" alt="The Farmacy" loading="lazy" />
+		</div>
+		<div class="text-center">
+			<a href="/support" class="btn btn-warning rounded-0 px-3 py-2 fw-medium">Become A Sponsor <img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></a>
 		</div>
 	</section>
 </BaseLayout>

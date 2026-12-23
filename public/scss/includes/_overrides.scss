@@ -1,15 +1,48 @@
+@use "bootstrap" as bootstrap;
+
 // Override declarations
 
 :root {
-	background-color: #000;
+	background-color: #eee;
 }
 
 .teamdirt {
 	--bs-columns: 6;
+	--site-grid-line: rgba(128, 128, 128, .17);
 	max-width: 1200px;
 	letter-spacing: -0.5px;
+	color: #111;
 
-	background-color: #000;
+	background-color: #eee;
+
+	#site-body {
+		min-width: 0;
+	}
+
+	.page-heading {
+		border-top: 1px solid var(--site-grid-line);
+		border-bottom: 1px solid var(--site-grid-line);
+	}
+
+	@include bootstrap.media-breakpoint-down(lg) {
+		position: relative;
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: 5;
+			pointer-events: none;
+			background-image:
+				linear-gradient(var(--site-grid-line), var(--site-grid-line)),
+				linear-gradient(var(--site-grid-line), var(--site-grid-line)),
+				linear-gradient(var(--site-grid-line), var(--site-grid-line));
+			background-position: 8px 0, calc(100% - 7px) 0, 0 7px;
+			background-size: 1px 100%, 1px 100%, 100% 1px;
+			background-repeat: no-repeat;
+		}
+	}
+
 	&.grid {
 		grid-template-areas:
 			"head head head head head head"
@@ -22,18 +55,8 @@
 		// font-size: 18px;
 		padding: 1em;
 		
-		&::before {
-			background: none;
-		}
-
 		#blog-heading {
-			text-align: center;
 			margin: 2em 0;
-
-			h1 {
-				font-size: 40px;
-				font-weight: 800;
-			}
 		}
 		
 		p {
@@ -48,8 +71,6 @@
 	&#home {
 	--bs-gap: 0;
 	max-width: 1440px;
-	background-color: #EEE;
-	// color: #111;
 
 	.home-content-grid {
 		--bs-columns: 12;
