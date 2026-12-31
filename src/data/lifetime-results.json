@@ -458,5 +458,50 @@
     "Category": "",
     "Racer ": "[Dirt Potentials] Rosales, Labrador",
     "Result": "DNF"
+  },
+
+  {
+    "Race ": "Ormoc Trail Fest",
+    "Date": "July 2026",
+    "Race Type": "Trail Race",
+    "Category": "25Km",
+    "Racer ": "Peñero",
+    "Result": "5th Male (5th overall); 1st M35–39; 3:49:51"
+  },
+
+  {
+    "Race ": "Ormoc Trail Fest",
+    "Date": "July 2026",
+    "Race Type": "Trail Race",
+    "Category": "25Km",
+    "Racer ": "Viojan",
+    "Result": "Champion Female (6th overall); 1st F35–39; 3:54:19"
+  },
+
+  {
+    "Race ": "Ormoc Trail Fest",
+    "Date": "July 2026",
+    "Race Type": "Trail Race",
+    "Category": "25Km",
+    "Racer ": "Barbosa",
+    "Result": "23rd Male (joint 27th overall); 3rd M U23; 5:10:11"
+  },
+
+  {
+    "Race ": "Ormoc Trail Fest",
+    "Date": "July 2026",
+    "Race Type": "Trail Race",
+    "Category": "15Km",
+    "Racer ": "Velasco",
+    "Result": "2nd Male (2nd overall); 1st M U23; 1:26:20"
+  },
+
+  {
+    "Race ": "Ormoc Trail Fest",
+    "Date": "July 2026",
+    "Race Type": "Trail Race",
+    "Category": "15Km",
+    "Racer ": "Labrador",
+    "Result": "13th Female (41st overall); 1st F U18; 2:41:10"
   }
 ]
