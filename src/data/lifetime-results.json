@@ -503,5 +503,23 @@
     "Category": "15Km",
     "Racer ": "Labrador",
     "Result": "13th Female (41st overall); 1st F U18; 2:41:10"
+  },
+
+  {
+    "Race ": "Ormoc Eco Adventure Challenge",
+    "Date": "July 2026",
+    "Race Type": "AR",
+    "Category": "",
+    "Racer ": "Team Dirt Core A (ROX / Pitman)",
+    "Result": "Champion"
+  },
+
+  {
+    "Race ": "Ormoc Eco Adventure Challenge",
+    "Date": "July 2026",
+    "Race Type": "AR",
+    "Category": "",
+    "Racer ": "Team Dirt Core B (Coach Jedi / Tita Ting's)",
+    "Result": "2nd"
   }
 ]
