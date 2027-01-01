@@ -37,37 +37,37 @@ Some of our highlights include our duathlon debut in Baybay, taking the top two 
 	<div class="carousel-inner">
 		<div class="carousel-item active">
 			<div class="d-flex">
-				<img src="/assets/img/blog/2026-recap/1.png" class="d-block w-50" alt="A Year Out There: Team Dirt's 2026 performance recap">
-				<img src="/assets/img/blog/2026-recap/2.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 2 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/1.webp" class="d-block w-50" width="1200" height="1200" alt="A Year Out There: Team Dirt's 2026 performance recap">
+				<img src="/assets/img/blog/2026-recap/2.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 2 of 11">
 			</div>
 		</div>
 		<div class="carousel-item">
 			<div class="d-flex">
-				<img src="/assets/img/blog/2026-recap/3.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 3 of 11" loading="lazy">
-				<img src="/assets/img/blog/2026-recap/4.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 4 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/3.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 3 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/4.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 4 of 11" loading="lazy">
 			</div>
 		</div>
 		<div class="carousel-item">
 			<div class="d-flex">
-				<img src="/assets/img/blog/2026-recap/5.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 5 of 11" loading="lazy">
-				<img src="/assets/img/blog/2026-recap/6.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 6 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/5.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 5 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/6.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 6 of 11" loading="lazy">
 			</div>
 		</div>
 		<div class="carousel-item">
 			<div class="d-flex">
-				<img src="/assets/img/blog/2026-recap/7.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 7 of 11" loading="lazy">
-				<img src="/assets/img/blog/2026-recap/8.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 8 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/7.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 7 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/8.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 8 of 11" loading="lazy">
 			</div>
 		</div>
 		<div class="carousel-item">
 			<div class="d-flex">
-				<img src="/assets/img/blog/2026-recap/9.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 9 of 11" loading="lazy">
-				<img src="/assets/img/blog/2026-recap/10.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 10 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/9.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 9 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/10.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 10 of 11" loading="lazy">
 			</div>
 		</div>
 		<div class="carousel-item">
 			<div class="d-flex justify-content-center">
-				<img src="/assets/img/blog/2026-recap/11.png" class="d-block w-50" alt="Team Dirt 2026 recap, slide 11 of 11" loading="lazy">
+				<img src="/assets/img/blog/2026-recap/11.webp" class="d-block w-50" width="1200" height="1200" alt="Team Dirt 2026 recap, slide 11 of 11" loading="lazy">
 			</div>
 		</div>
 	</div>
