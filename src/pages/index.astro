@@ -7,10 +7,10 @@ const placeholder = "/assets/img/placeholder.svg";
 const icons = "/assets/img/icons";
 const heroSlides = [
 	// { src: "/assets/img/hero/homepage-hero-1.jpg", alt: "Team Dirt racers holding the Philippine flag after a race" },
+	{ src: "/assets/img/hero/homepage-hero-5.jpg", alt: "Team Dirt racers moving through a forest trail" },
 	{ src: "/assets/img/hero/homepage-hero-2.jpg", alt: "Team Dirt cyclists riding a palm-lined road" },
 	// { src: "/assets/img/hero/homepage-hero-3.jpg", alt: "Team Dirt cyclists preparing at a night race finish" },
 	{ src: "/assets/img/hero/homepage-hero-4.jpg", alt: "Team Dirt racers running together on the road" },
-	{ src: "/assets/img/hero/homepage-hero-5.jpg", alt: "Team Dirt racers moving through a forest trail" },
 	// { src: "/assets/img/hero/homepage-hero-6.jpg", alt: "Team Dirt cyclists riding past banana trees" },
 	{ src: "/assets/img/hero/homepage-hero-7.jpg", alt: "Team Dirt at the finish of Taragobay Adventure Race" },
 	{ src: "/assets/img/hero/homepage-hero-8.jpg", alt: "Team Dirt trying to catch up to the lead team in Palompon" },
@@ -42,19 +42,16 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	pageDescription="Meet Team Dirt, a multisport endurance and adventure team from Eastern Visayas, Philippines. Explore our races, stories, and ways to support the team."
 	bodyId="home"
 	bodyClass="teamdirt grid m-auto"
-	mainClass="px-2 px-lg-4"
 >
-	<!-- Hero -->
-	<section id="hero" class="home-hero">
-		<div class="home-section-heading py-5">
-			<h1 class="display-1 fw-medium mb-4">Team Dirt</h1>
-			<div class="d-flex align-items-end justify-content-between gap-3">
-				<p class="mb-0">
-					Multisport endurance and adventure team from Eastern Visayas, Philippines
-				</p>
-				<a href="/team-composition" class="btn btn-warning rounded-0 text-nowrap py-2 px-3">Our Story <img src={`${icons}/arrow-right.svg`} alt="" width="15" height="15" /></a>
+	<!-- Hero and next race -->
+	<div class="home-feature">
+		<section id="hero" class="home-hero" aria-labelledby="home-hero-title">
+			<h1 id="home-hero-title" class="home-hero-title fw-medium mb-3">Team Dirt</h1>
+			<div class="home-hero-copy">
+				<p class="mb-0">Multisport endurance and adventure team from Eastern Visayas, Philippines</p>
+				<a href="/team-composition" class="btn btn-warning rounded-0 mono text-uppercase text-nowrap py-2 px-3">Our Story</a>
 			</div>
-		</div>
+		</section>
 		<div id="home-hero-carousel" class="carousel slide position-relative" aria-label="Team Dirt race photos">
 			<div class="carousel-inner">
 				{heroSlides.map((slide, index) => (
@@ -72,7 +69,40 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 				</button>
 			</div>
 		</div>
-	</section>
+		<section id="next-race" class="home-next-race" aria-labelledby="next-race-title">
+			<h2 id="next-race-title" class="fw-normal mb-2">Next race</h2>
+			<div class="home-next-race-details">
+				<div>
+					<p class="mb-1">A1 World Championships<br />Langkawi Island, Malaysia<br /><time datetime="2027-05-06">May 6 to 9, 2027</time></p>
+					<p class="home-next-race-type text-uppercase mb-0">Race type: Adventure race</p>
+				</div>
+				<div class="home-next-race-timer mono">
+					<p class="text-uppercase mb-1">Time until race day:</p>
+					<span id="next-race-countdown" data-race-start="2027-05-06T00:00:00+08:00">Calculating...</span>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<script>
+		const countdown = document.getElementById('next-race-countdown');
+		if (countdown) {
+			const raceStart = new Date(countdown.dataset.raceStart).getTime();
+			const updateCountdown = () => {
+				const remaining = raceStart - Date.now();
+				if (remaining <= 0) {
+					countdown.textContent = 'Race day has arrived';
+					return;
+				}
+				const days = Math.floor(remaining / 86400000);
+				const hours = Math.floor((remaining % 86400000) / 3600000);
+				const minutes = Math.floor((remaining % 3600000) / 60000);
+				countdown.textContent = `${days} Days ${hours} Hours ${String(minutes).padStart(2, '0')} Minutes`;
+			};
+			updateCountdown();
+			setInterval(updateCountdown, 60000);
+		}
+	</script>
 
 	<!-- Lineup -->
 	<section id="meet-the-team" class="home-team">
@@ -110,11 +140,13 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 			{recentResults.map((result) => (
 				<li class="d-flex align-items-end gap-2 py-3">
 					<span class="home-result-arrow ps-3 lh-1" aria-hidden="true"><img src={`${icons}/arrow-down-right-black.svg`} alt="" width="19" height="19" /></span>
-					<div class="flex-grow-1">
-						<h3 class="fs-6 fw-normal mb-1">{result["Race "].trim()}</h3>
-						<p class="mb-0 lh-sm">{result["Racer "].replace(/^\[[^\]]*\]\s*|^\([^)]*\)\s*/, "")}{result.Category ? `, ${result.Category}` : ""}</p>
+					<div class="home-result-copy flex-grow-1">
+						<h3 class="fs-6 fw-medium mb-1 text-break">{result["Race "].trim()}</h3>
+
+						<p class="mb-0 lh-sm text-break">{result["Racer "].replace(/^\[[^\]]*\]\s*|^\([^)]*\)\s*/, "")}{result.Category ? `, ${result.Category}` : ""}</p>
+
+						<span class="mono small text-uppercase d-block text-break">{result.Result}</span>
 					</div>
-					<span class="mono small text-uppercase text-end flex-shrink-0">{result.Result}</span>
 				</li>
 			))}
 		</ul>

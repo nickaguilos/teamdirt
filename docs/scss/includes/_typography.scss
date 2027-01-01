@@ -19,3 +19,9 @@ figcaption {
 h1,h2,h3,h4,h5,h6 {
 	letter-spacing: -0.029em;
 }
+
+body {
+	@media screen and (min-width: 900px) {
+		font-size: 18px;
+	}
+}
