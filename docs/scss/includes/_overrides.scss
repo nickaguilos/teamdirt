@@ -2,13 +2,12 @@
 
 // Override declarations
 
-:root {
+:root, html {
 	background-color: #eee;
 }
 
 .teamdirt {
 	--bs-columns: 6;
-	--site-grid-line: rgba(128, 128, 128, .17);
 	max-width: 1200px;
 	letter-spacing: -0.5px;
 	color: #111;

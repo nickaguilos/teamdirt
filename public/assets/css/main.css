@@ -11220,13 +11220,12 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
-:root {
+:root, html {
   background-color: #eee;
 }
 
 .teamdirt {
   --bs-columns: 6;
-  --site-grid-line: rgba(128, 128, 128, .17);
   max-width: 1200px;
   letter-spacing: -0.5px;
   color: #111;
@@ -11313,8 +11312,7 @@ h1, h2, h3, h4, h5, h6 {
   /* OPEN STATE */
 }
 #site-head #logo {
-  width: 27px;
-  height: 41px;
+  width: 40px;
 }
 @media screen and (max-width: 699px) {
   #site-head {
@@ -11407,6 +11405,18 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+html[data-bs-theme=dark] {
+  background-color: #101010;
+}
+
+#home.teamdirt {
+  --site-grid-line: rgba(255, 255, 255, .14);
+  background-color: #101010;
+  color: #f5f5f2;
+}
+#home.teamdirt #site-head .menu-toggle span {
+  background: currentColor;
+}
 #home.teamdirt .home-section-heading {
   padding-left: clamp(2rem, 12.4vw, 5rem);
   padding-right: 1.375rem;
@@ -11440,8 +11450,7 @@ h1, h2, h3, h4, h5, h6 {
   filter: invert(1);
 }
 #home.teamdirt .home-blog {
-  background: #292929;
-  color: #fff;
+  background: #202020;
 }
 #home.teamdirt .home-blog h3 {
   display: -webkit-box;
@@ -11457,8 +11466,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 #home.teamdirt .home-support {
   min-height: 465px;
-  background: #0b0b0b;
-  color: #fff;
+  background: #171717;
+}
+#home.teamdirt .home-sponsors-grid img {
+  filter: brightness(0) invert(1);
+}
+#home.teamdirt .home-footer {
+  background-color: #101010;
+  border-top: 1px solid var(--site-grid-line);
 }
 #home.teamdirt .home-sponsors-grid {
   display: grid;
@@ -11491,7 +11506,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 #home.teamdirt #site-footer .home-footer-brand img {
   width: 32px;
-  filter: brightness(0);
 }
 @media (max-width: 991.98px) {
   #home.teamdirt .home-hero {

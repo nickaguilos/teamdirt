@@ -6,6 +6,7 @@ const {
     bodyId = "",
     bodyClass = "",
     mainClass = "",
+	theme,
 	pageDescription = "",
 	pageUrl = "",
 	pageImage = "/assets/img/og-image.png",
@@ -15,7 +16,7 @@ const {
 		? pageImage
 		: new URL(pageImage, Astro.site).href;
 ---
-<html lang="en">
+<html lang="en" data-bs-theme={theme}>
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">

@@ -38,6 +38,7 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 
 <BaseLayout
 	pageTitle={pageTitle}
+	theme="dark"
 	pageDescription="Meet Team Dirt, a multisport endurance and adventure team from Eastern Visayas, Philippines. Explore our races, stories, and ways to support the team."
 	bodyId="home"
 	bodyClass="teamdirt grid m-auto"
@@ -46,7 +47,7 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	<!-- Hero -->
 	<section id="hero" class="home-hero">
 		<div class="home-section-heading py-5">
-			<h1 class="display-5 fw-medium mb-4">Team Dirt</h1>
+			<h1 class="display-1 fw-medium mb-4">Team Dirt</h1>
 			<div class="d-flex align-items-end justify-content-between gap-3">
 				<p class="mb-0">
 					Multisport endurance and adventure team from Eastern Visayas, Philippines
@@ -75,10 +76,10 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 
 	<!-- Lineup -->
 	<section id="meet-the-team" class="home-team">
-		<div class="home-section-heading py-5">
-			<h2 class="mb-1 fw-normal">Meet the team</h2>
+		<div class="home-section-heading pt-5 pb-4">
+			<h2 class="mb-1 fw-medium">Meet the team</h2>
 			<p class="mb-0">
-				Different sports backgrounds, singular team. <br>Meet the racers behind Team Dirt
+				Different sports backgrounds, singular team. <br>Meet the racers and support system of Team Dirt
 			</p>
 		</div>
 		<div class="position-relative">
@@ -103,7 +104,7 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	<!-- Race results -->
 	<section id="race-lineup" class="py-5">
 		<div class="home-section-heading pb-5">
-			<h2 class="mb-0 fw-normal">Current race results</h2>
+			<h2 class="mb-0 fw-medium">Current race results</h2>
 		</div>
 		<ul class="list-unstyled mb-4">
 			{recentResults.map((result) => (
@@ -123,20 +124,21 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	</section>
 
 	<!-- Blog -->
-	<section id="blog" class="home-blog p-0 pt-4 pb-5">
+	<section id="blog" class="home-blog p-0 py-5">
 		<div class="home-section-heading mb-4">
-			<h2 class="fw-normal mb-0">Stories from the course</h2>
+			<h2 class="fw-medium mb-0">Stories from the course</h2>
+			<p class="mb-0"> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odit, perspiciatis. </p>
 		</div>
 		<div class="grid home-content-grid column-gap-4">
 			{stories.map((story) => (
 				<article class="g-col-12 g-col-lg-4 grid home-content-grid gap-4 px-lg-3">
 					<a href={story.url} aria-label={story.frontmatter.title} class="g-col-5 g-col-lg-12 ratio ratio-1x1">
-						<img src={placeholder} alt="" class="object-fit-cover" loading="lazy" />
+						<img src={story.frontmatter.heroImg || placeholder} alt="" class="object-fit-cover" loading="lazy" />
 					</a>
 					<div class="g-col-7 g-col-lg-12 pe-3">
-						<h3 class="h5 fw-normal mb-1"><a class="link-light text-decoration-none" href={story.url}>{story.frontmatter.title}</a></h3>
-						<p class="mono small text-uppercase text-secondary mb-2">{story.frontmatter.category}</p>
-						<p class="home-story-excerpt lh-sm mb-0">{story.frontmatter.excerpt}</p>
+						<h3 class="h6 fw-medium mb-1"><a class="link-light text-decoration-none" href={story.url}>{story.frontmatter.title}</a></h3>
+						<p class="mono small text-uppercase text-body-secondary mb-2">{story.frontmatter.category}</p>
+						<p class="home-story-excerpt small mb-0">{story.frontmatter.excerpt}</p>
 					</div>
 				</article>
 			))}
@@ -146,8 +148,8 @@ const stories = Object.values(import.meta.glob("./blog/*.md", { eager: true }))
 	<!-- Support -->
 	<section id="support-team" class="home-support d-flex align-items-center py-5">
 		<div class="px-4 px-lg-0">
-			<h2 class="fw-normal mb-4">Help us reach<br />the next start line.</h2>
-			<p class="small mb-3">Your support helps with race fees, gear, and travel.<br />Partner with Team Dirt and help us keep racing.</p>
+			<h2 class="fw-medium mb-4">Help us reach<br />the next start line.</h2>
+			<p class="mb-3">Your support helps with race fees, gear, and travel.<br />Partner with Team Dirt and help us keep racing.</p>
 			<a href="/support" class="btn btn-warning rounded-0 px-3 py-2 fw-medium">Support Team Dirt <img src={`${icons}/arrow-right.svg`} alt="" width="19" height="19" /></a>
 		</div>
 	</section>
