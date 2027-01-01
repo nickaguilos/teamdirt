@@ -1,6 +1,6 @@
 ---
 layout: "../../layouts/BlogPostLayout.astro"
-title: "Year In Dirt"
+title: "A Year Out There"
 date: 2026-12-31
 heroImg: "/assets/img/blog/2026-recap/hero.png"
 category: "Updates"
@@ -10,8 +10,6 @@ excerpt: "On March 20, under the heat of a Tacloban morning, athletes gathered f
 ---
 
 <div class="my-3">
-
-# 2026: A Year Out There
 
 It's been a busy year for Team Dirt.
 
